@@ -1,0 +1,15 @@
+plugins {
+    id("com.android.application")
+    id("org.jetbrains.kotlin.android")
+}
+android {
+    namespace = "sk.airam777.gladiatorik"
+    compileSdk = 35
+    defaultConfig {
+        applicationId = "sk.airam777.gladiatorik"
+        minSdk = 23
+        targetSdk = 28
+        versionCode = 1
+        versionName = "1.0"
+    }
+}
