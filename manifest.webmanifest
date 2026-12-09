@@ -1,0 +1,11 @@
+{
+  "name": "Gladiatorik — Swords and Sandals 2",
+  "short_name": "Gladiatorik",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#080b12",
+  "theme_color": "#111827",
+  "description": "Mobilná testovacia verzia klasickej gladiátorskej hry."
+}
