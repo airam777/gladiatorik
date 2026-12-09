@@ -17,12 +17,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - name: Download Ruffle web player
+      - name: Prepare local game and Ruffle
         run: |
           npm install --no-save @ruffle-rs/ruffle
           mkdir -p app/src/main/assets/ruffle
           cp -R node_modules/@ruffle-rs/ruffle/* app/src/main/assets/ruffle/
+          cp 4177.swf app/src/main/assets/4177.swf
       - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
       - name: Build debug APK
         run: gradle assembleDebug
       - uses: actions/upload-artifact@v4
